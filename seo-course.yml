@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2026-12-17 13:00">
+  <shop>
+    <name>Proxima Digital</name>
+    <url>https://proximadigital.ru/</url>
+    <email>info@proximadigital.ru</email>
+    <picture>https://static.tildacdn.com/tild6164-6365-4239-a261-326166636334/logo_full_orange.svg</picture>
+    <description>Digital агентство Proxima Digital. Разработка сайтов, SEO-продвижение и обучение SEO.</description>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="500">Маркетинг</category>
+      <category id="505" parentId="500">SEO-маркетинг</category>
+    </categories>
+    <offers>
+      <offer id="seo-tilda-course-2027">
+        <name>SEO с нуля для сайтов на Тильде</name>
+        <url>https://proximadigital.ru/seo-obuchenie</url>
+        <categoryId>505</categoryId>
+        <price>25000</price>
+        <currencyId>RUR</currencyId>
+        <param name="Ближайшая дата">2027-02-15</param>
+        <param name="Продолжительность" unit="день">42</param>
+        <param name="План" unit="Аналитика и семантика" order="1">Анализ сайта, сбор поисковых запросов и составление карты релевантности.</param>
+        <param name="План" unit="Технический аудит" order="2">Проверка технического состояния сайта и устранение ошибок SEO.</param>
+        <param name="План" unit="Локальное SEO" order="3">Оптимизация присутствия бизнеса в локальном поиске.</param>
+        <param name="План" unit="Внешнее продвижение" order="4">Анализ ссылок и работа с внешними ссылками.</param>
+        <param name="План" unit="Контент-маркетинг" order="5">Подготовка и распространение контента для поискового продвижения.</param>
+        <param name="План" unit="Отчётность" order="6">Оценка результатов SEO и подготовка отчётности.</param>
+        <param name="Формат обучения">В группе c наставником</param>
+        <param name="Есть домашние работы">true</param>
+        <param name="Сложность">Для новичков</param>
+        <param name="Тип обучения">Курс</param>
+        <param name="Результат обучения">Сертификат</param>
+        <description>Онлайн-курс SEO с нуля для сайтов на Тильде: анализ сайта, семантика, техническая оптимизация, локальное SEO, внешнее продвижение, контент-маркетинг и отчётность. Подходит веб-дизайнерам, начинающим SEO-специалистам и предпринимателям. Шесть недель обучения, проверка домашних заданий, обратная связь и бессрочный доступ к материалам.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
